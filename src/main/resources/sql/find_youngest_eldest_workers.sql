@@ -1,4 +1,4 @@
-SELECT 'YOUNGEST', name , birthday FROM worker
+SELECT 'YOUNGEST' as TYPE, name , birthday FROM worker
 WHERE birthday = (SELECT max(birthday) FROM worker)
 UNION ALL
 SELECT 'OLDEST', name, birthday from worker
